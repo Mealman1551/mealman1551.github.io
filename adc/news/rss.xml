@@ -5,9 +5,18 @@
 <link>https://mealman1551.github.io/adc/news/</link>
 <description>Latest news from ADC</description>
 <language>en</language>
-<lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
 <atom:link href="https://mealman1551.github.io/adc/news/rss.xml" rel="self" type="application/rss+xml" />
 
+
+    <item>
+      <title>ADC has now deb and rpm packages</title>
+      <link>https://mealman1551.github.io/adc/news/</link>
+      <description>ADC now has official deb and rpm packages available for download. You can find them on the release page and on the download page.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://mealman1551.github.io/adc/news/#2060-12-29-adc-debrpm</guid>
+    </item>
+        
 
     <item>
       <title>ADC 1.5.0 released</title>
