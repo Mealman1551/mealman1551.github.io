@@ -1,0 +1,1 @@
+[![pages-build-deployment](https://github.com/Mealman1551/mealman1551.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Mealman1551/mealman1551.github.io/actions/workflows/pages/pages-build-deployment)
