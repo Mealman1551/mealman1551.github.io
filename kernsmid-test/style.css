@@ -1,0 +1,88 @@
+:root {
+    color-scheme: light;
+    font-family: "Arial", Helvetica, sans-serif;
+    color: #333;
+    background: #fff;
+}
+
+body {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.page {
+    max-width: 760px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+}
+
+header {
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    margin: 0;
+    color: #d7ad07;
+    font-size: 2.25rem;
+}
+
+.subtitle {
+    margin: 0.25rem 0 0;
+    color: #666;
+}
+
+h2 {
+    margin-top: 2rem;
+    font-size: 1.25rem;
+}
+
+ol {
+    padding-left: 1.5rem;
+}
+
+a {
+    color: #004dc0;
+    text-underline-offset: 0.2em;
+}
+
+a:hover {
+    color: #140085;
+}
+
+code {
+    font-family: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+    font-size: 0.9em;
+}
+
+pre {
+    overflow-x: auto;
+    padding: 0.75rem;
+    background: #f5f5f5;
+}
+
+.copy-button {
+    padding: 0.3rem 0.6rem;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.copy-button:disabled {
+    cursor: wait;
+}
+
+.copy-status {
+    margin-left: 0.5rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+    .page {
+        margin: 1.5rem auto;
+    }
+}
